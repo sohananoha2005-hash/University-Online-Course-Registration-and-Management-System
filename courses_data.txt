@@ -1,0 +1,13 @@
+COURSE|CSE101|New Java|1|Jan-May|1
+COURSE|CSE102|OOP|1|Jan-May|1
+COURSE|CSE400|Advanced Math|45|May-Sep|8
+COURSE|MATH 101|Math|30|Jan-May|5
+COURSE|PHY 109|Physics|30|Jan-May|1
+COURSE|CSE500|OOP|30|Jan-May|1
+COURSE|CSE120|Data Structures|20|Jan-May|0
+COURSE|CSE 212|Advanced Java|30|May-Dec|0
+COURSE|CSE 119|Advanced Java|45|Jan-May|0
+COURSE|CSE123|Advanced Data Structure|50|Jan-May|0
+COURSE|CSE 159|Advanced Object Oriented Programming|60|Jan-May|0
+COURSE|PHY 110|Physics|20|Jan-May|1
+COURSE|CSE 160|Advanced OOP Laboratory|40|Jan-May|0

@@ -1,0 +1,28 @@
+ADMIN|1|Admin|admin@gmail.com|1234
+STUDENT|101|soha|soha@gmail.com|1234
+STUDENT|102|ruhi|ruhi@gmail.com|1234
+STUDENT|103|andry|ruhi@gmail.com|1234
+STUDENT|4|pp|ppnoor|1234
+ADMIN|110|Nihal|nihal@gmail.com|1234
+STUDENT|201|rumi|rumi@gmail.com|1234
+STUDENT|567|rimi|rimi@gmail.com|rimi
+STUDENT|315|OIshi|oishi@gmail.com|1234
+STUDENT|320|soha|soha@gmail.com|1234
+STUDENT|351|tauhid|tauhid@gmail.com|1234
+ADMIN|100|ADMIN1|admin1@gmail.com|1234
+STUDENT|120|Noha|noha@gmail.com|1234
+ADMIN|200|Admin2|admin@gmail.com|1234
+STUDENT|500|Ruhi|ruhi@gmail.com|1234
+ADMIN|10|Admin 2|admin@gmail.com|1234
+STUDENT|19|Noha|noha@gmail.com|1234
+STUDENT|21|Noha|noha@gmail.com|1234
+ADMIN|119|Admin3|admin@gmail.com|1234
+STUDENT|1000|Noha|noha@gmail.com|1234
+STUDENT|1001|Noha|noha@gmail.com|1234
+ADMIN|9|Admin 10|admin@gmail,com|1234
+STUDENT|220|Noha|noha@gmail.com|1234
+ADMIN|1024|Admin 11|admin@gmail.com|12345
+ADMIN|1025|Admin12|admin12@gmail.com|1234
+STUDENT|224|Ruhi|ruhi24@gmail.com|1234
+STUDENT|215|Oishi|oishi@gmail.com|1234
+ADMIN|1026|Admin13|admin13@gmail.com|12345

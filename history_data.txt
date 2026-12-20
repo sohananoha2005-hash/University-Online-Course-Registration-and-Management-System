@@ -1,0 +1,40 @@
+Admin updated course CSE101
+Admin updated course CSE101
+Admin created course CSE102
+soha enrolled in course CSE102
+Admin created course CSE200
+Admin updated course CSE200
+soha enrolled in course CSE200
+Admin created course CSE400
+Admin updated course CSE400
+rumi enrolled in course CSE400
+Admin created course MATH 101
+soha enrolled in course MATH 101
+rimi enrolled in course CSE400
+rimi enrolled in course MATH 101
+Admin created course PHY 109
+OIshi enrolled in course CSE400
+soha enrolled in course CSE400
+tauhid enrolled in course CSE400
+Admin created course CSE500
+soha enrolled in course CSE500
+Noha enrolled in course CSE400
+Admin created course CSE120
+Ruhi enrolled in course PHY 109
+Admin created course CSE 212
+Admin updated course CSE 212
+Noha enrolled in course CSE400
+Admin created course CSE 119
+Admin updated course CSE 119
+Noha enrolled in course MATH 101
+Noha enrolled in course MATH 101
+Admin created course CSE123
+Admin updated course CSE123
+Noha enrolled in course MATH 101
+Admin created course CSE 159
+Admin updated course CSE 159
+Admin12 created course PHY 110
+Ruhi enrolled in course PHY 110
+Oishi enrolled in course CSE400
+Admin created course CSE 160
+Admin updated course CSE 160
